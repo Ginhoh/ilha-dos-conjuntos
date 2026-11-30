@@ -1,0 +1,16 @@
+{
+  "name": "ilha-dos-conjuntos",
+  "version": "1.0.0",
+  "description": "A Ilha dos Conjuntos — Jogo educativo de Teoria dos Conjuntos e Lógica Matemática para crianças de 8 a 12 anos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": ["educativo", "conjuntos", "logica", "matematica", "criancas"],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs"
+}
